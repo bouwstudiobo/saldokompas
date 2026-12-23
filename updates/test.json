@@ -1,0 +1,7 @@
+{
+ "versie": "1.8.8.1",
+ "datum": "2026-12-23",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.1.zip",
+ "sha256": "22a56141c53d760192252769447576eebfd4f830dccd9084b0f3fd5aea11fd1d",
+ "wijzigingen": "- Testversie: bij Instellingen > Algemeen, tabblad Inloggen, kun je nu je gebruikersnaam en wachtwoord wijzigen. Je vult eerst je huidige wachtwoord in."
+}
