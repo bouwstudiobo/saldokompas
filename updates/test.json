@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.12",
+ "versie": "1.8.9.13",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.12.zip",
- "sha256": "29977bb9a5560b4dc50d164b723522fe9bc1da796ea90d8edb518635e997f92f",
- "wijzigingen": "- Doneerknoppen: de hartjes zijn rood en iets groter."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.13.zip",
+ "sha256": "02ffa2b6aff26d53adb866fa99cad8cbf8bf78ccaa0ba7aa8090aa60fabb1cb5",
+ "wijzigingen": "- Over SaldoKompas, tabblad Hoe het is ontstaan: toelichting dat het bedrijf al al tientallen jaren bestaat en het programma als dank aan opdrachtgevers en relaties, en voor kleine mkb-bedrijven, gratis beschikbaar is, met een bijdrageknop."
 }
