@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.2",
+ "versie": "1.8.9.3",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.2.zip",
- "sha256": "07a577c2a1cb6cd2c1d3f4acc481957e5069e9b94fe3670f9503f743bda3f01f",
- "wijzigingen": "- Offertes: de opmaak van het offertenummer is per bedrijf te kiezen bij Instellingen: jaar en volgnummer (2026-001) of datum en volgnummer van die dag (261223-01). Bestaande nummers veranderen niet."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.3.zip",
+ "sha256": "4ae8e90fe8a44fd7019ec38a6aa202fee272ee59a1a9ddca36e14a10955e1162",
+ "wijzigingen": "- Offertes: bij een verzonden of geaccepteerde offerte kun je een referentie van de opdrachtgever invullen (bijvoorbeeld hun ordernummer). Die komt als orderreferentie op de facturen uit de offerte; zonder referentie blijft het \"Offerte <nummer>\"."
 }
