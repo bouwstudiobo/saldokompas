@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.12",
+ "versie": "1.8.8.13",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.12.zip",
- "sha256": "dff6a28d99ee3a2287e848f67e7dbb1c31fc9d2b17ea912b01bbb48c78eb3216",
- "wijzigingen": "- Fout opgelost: een offerte per e-mail versturen gaf \"Er ging iets mis\" (onverwacht argument 'bijlage_ids')."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.13.zip",
+ "sha256": "a946e149f8530c80e2d22f2e189a73d6ecee7079fa035a5b69aa6ebf46f71523",
+ "wijzigingen": "- Een offerte blijft op concept staan als het versturen onverwacht mislukt (eerder kreeg hij ten onrechte de status verzonden)."
 }
