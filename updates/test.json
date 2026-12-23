@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.17",
+ "versie": "1.8.9.1",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.17.zip",
- "sha256": "d078e8d05bf380490fb2dbcb7ce01cedd5babd8e98afd9287d7350695c04ffef",
- "wijzigingen": "- \"Testversies\" heten voortaan \"Betaversies\" (knop, melding en label in Instellingen > Programma-update)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.1.zip",
+ "sha256": "de0689e2bda49b2281536cfe6a61ed7584ca8debcfad01128abc4fb13efd2f68",
+ "wijzigingen": "- Offerte: voorbeeldteksten in de invoervelden (onderdelenbibliotheek, planning) en de standaardtekst van de offertebrief zijn algemeen gemaakt, zonder voorbeelden uit één branche."
 }
