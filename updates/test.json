@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.3",
+ "versie": "1.8.9.4",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.3.zip",
- "sha256": "4ae8e90fe8a44fd7019ec38a6aa202fee272ee59a1a9ddca36e14a10955e1162",
- "wijzigingen": "- Offertes: bij een verzonden of geaccepteerde offerte kun je een referentie van de opdrachtgever invullen (bijvoorbeeld hun ordernummer). Die komt als orderreferentie op de facturen uit de offerte; zonder referentie blijft het \"Offerte <nummer>\"."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.4.zip",
+ "sha256": "cd61b68675295b1565c68ce2c6bf2b1320f1137e9a59487df69a9975891bc60d",
+ "wijzigingen": "- Offertes: het standaardsjabloon en de opmaak van het offertenummer staan nu op het tabblad Offertesjabloon. Naast de vaste opmaken kun je een eigen opmaak samenstellen met {JJJJ}, {JJ}, {MM}, {DD} en een volgnummer ({NN}, {NNN}), bijvoorbeeld OF{JJ}{MM}-{NNN}."
 }
