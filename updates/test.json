@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.13",
+ "versie": "1.8.8.14",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.13.zip",
- "sha256": "a946e149f8530c80e2d22f2e189a73d6ecee7079fa035a5b69aa6ebf46f71523",
- "wijzigingen": "- Een offerte blijft op concept staan als het versturen onverwacht mislukt (eerder kreeg hij ten onrechte de status verzonden)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.14.zip",
+ "sha256": "7c64b8571c504015b54444ce84625f846dd9a0e03950acd35a14134e45ca6233",
+ "wijzigingen": "- E-mail: regels die met \"- \" beginnen worden een nette opsomming met streepje en inspringing; een regel zonder streepje direct eronder hoort bij hetzelfde punt."
 }
