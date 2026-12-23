@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.24",
+ "versie": "1.8.9.25",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.24.zip",
- "sha256": "9cbaecbff8f131a2a7791fcebb9d2b027732b49696146d57be9b19fe50c21191",
- "wijzigingen": "- Menu: de onderdelen (Verkoop, Inkoop, Bank, Rapporten, Beheer, Help) kun je aanklikken om ze in of uit te vouwen. Er is steeds één onderdeel open: dat van de pagina waar je bent. Opent er een ander, dan klapt het vorige dicht."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.25.zip",
+ "sha256": "1d739cdca2adcb622547acffb6af539435b7378228fc9ea125e0a7c8ac697f94",
+ "wijzigingen": "- Menu: een ingeklapt onderdeel heeft een pijltje omlaag, een uitgeklapt onderdeel een pijltje omhoog."
 }
