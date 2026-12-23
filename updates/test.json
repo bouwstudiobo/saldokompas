@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.1",
+ "versie": "1.8.8.2",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.1.zip",
- "sha256": "22a56141c53d760192252769447576eebfd4f830dccd9084b0f3fd5aea11fd1d",
- "wijzigingen": "- Testversie: bij Instellingen > Algemeen, tabblad Inloggen, kun je nu je gebruikersnaam en wachtwoord wijzigen. Je vult eerst je huidige wachtwoord in."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.2.zip",
+ "sha256": "184d8e4ff574a23316cea45343019e69ca25c2883ea6dc788e95b748a305643a",
+ "wijzigingen": "- Testversie: de gekleurde lijn naast het blok met factuurnummer, bedrag en IBAN in e-mails is per bedrijf in te stellen, bij Instellingen bedrijf onder Lettertype en kleur (Kleur van de lijn in e-mails)."
 }
