@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.22",
+ "versie": "1.8.9.23",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.22.zip",
- "sha256": "c08dc62169c95607cbf016c2a9b8a669081420ec838321384f99800c0f95dafa",
- "wijzigingen": "- Instellingen, inkoopfacturen uit e-mail: het datumveld is smaller en er staat ruimte tussen datum en map."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.23.zip",
+ "sha256": "3abd4712b4017879f196f5b45984d49f8e59ce67213344419e240c2b8a15eae3",
+ "wijzigingen": "- Startpagina: de tegel Overzicht is vervangen door Offertes (nieuwe offerte en alle offertes). Importeren is van de startpagina gehaald (import en export staan in het menu).\n- Taken uitgebreid met openstaande offertes (en hoeveel er verlopen zijn) en met btw-aangifte en betalen van afgelopen kwartalen waar nog een saldo openstaat, met de uiterste datum. Het volgende factuurnummer staat niet meer op de startpagina."
 }
