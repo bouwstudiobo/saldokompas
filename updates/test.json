@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.17",
+ "versie": "1.8.9.18",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.17.zip",
- "sha256": "920987fa873d1d6dcec71d563ad47387f74136639fc7dbfe8d460ba2a2cec5e2",
- "wijzigingen": "- Gebruiksrechten: onder de tekst staat nu op welke datum en tijd je akkoord bent gegaan."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.18.zip",
+ "sha256": "018546dba802f67076be3557016ea89663b8f0711abca36a31ec9b50b730305b",
+ "wijzigingen": "- Gebruiksrechten: na een update begint het scherm met een korte verontschuldiging dat we je hier duidelijk op willen wijzen."
 }
