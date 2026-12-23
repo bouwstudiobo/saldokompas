@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.9",
+ "versie": "1.8.9.10",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.9.zip",
- "sha256": "bd86471d7b6c84bc98fecdae29ea3dfb0194d686f79728b2e3281db81e59df72",
- "wijzigingen": "- Over SaldoKompas: voor wie betaversies aan heeft staan, een tabblad Downloads met het aantal downloads per versie op GitHub (Setup en update), met een knop om te verversen."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.10.zip",
+ "sha256": "65e244cdac9c43eeccd7e2e27e71339337a32c84dbb71be313cc4f6670552849",
+ "wijzigingen": "- Downloads (Over SaldoKompas): in de kolom Update stond een technische tekst in plaats van het aantal; opgelost."
 }
