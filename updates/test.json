@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.21",
+ "versie": "1.8.9.22",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.21.zip",
- "sha256": "fa360b851d8fe7a6a49b8cef283896bf74c7090d01cc6719f91d076c3adef237",
- "wijzigingen": "- Inkoopfacturen uit e-mail: per bedrijf (Instellingen, tabblad E-mail) kun je PDF-bijlagen uit het postvak laten ophalen. Ze komen als concept bij Inkoop → Inkoopfacturen, met afzender en onderwerp erbij. Bij Microsoft 365 gaat dit via de bestaande koppeling met extra leesrechten (koppel opnieuw met \"Ook e-mail lezen\"); bij een gewone mailserver via IMAP. Het postvak wordt alleen gelezen. Het programma controleert elk kwartier en er is een knop \"Nu ophalen uit e-mail\". Alleen berichten vanaf de ingestelde datum tellen mee."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.22.zip",
+ "sha256": "c08dc62169c95607cbf016c2a9b8a669081420ec838321384f99800c0f95dafa",
+ "wijzigingen": "- Instellingen, inkoopfacturen uit e-mail: het datumveld is smaller en er staat ruimte tussen datum en map."
 }
