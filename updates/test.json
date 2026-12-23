@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.4",
+ "versie": "1.8.8.5",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.4.zip",
- "sha256": "4b1dbd447661ec8c887414f225b467f376a88c96242cfbc91c8fdb90fd724c44",
- "wijzigingen": "- Testversie: opsommingen in offertes (sjabloon Werkzaamheden) hebben een streepje in plaats van een bolletje, in de pdf en op het scherm."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.5.zip",
+ "sha256": "074b90125cf1b06f5f9b7cdc9fb79c811263746872fcab5e07e12a17b577ed27",
+ "wijzigingen": "- Testversie: een opsomming met een streepje of bolletje gevolgd door een tab (zoals uit Word geplakt) wordt nu ook als opsomming herkend, in plaats van aan elkaar geplakt."
 }
