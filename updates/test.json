@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.16",
+ "versie": "1.8.9.17",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.16.zip",
- "sha256": "9c5534c1890bc96a39c6364887b1e8302419f5388fee5359040903e117ec321a",
- "wijzigingen": "- Gebruiksrechten: na het toevoegen van het eerste bedrijf, en na een update zolang er nog geen akkoord is, verschijnt het scherm Gebruiksrechten. Zonder vinkje bij akkoord kun je het programma niet gebruiken. Het akkoord (met datum en versie) wordt lokaal bewaard."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.17.zip",
+ "sha256": "920987fa873d1d6dcec71d563ad47387f74136639fc7dbfe8d460ba2a2cec5e2",
+ "wijzigingen": "- Gebruiksrechten: onder de tekst staat nu op welke datum en tijd je akkoord bent gegaan."
 }
