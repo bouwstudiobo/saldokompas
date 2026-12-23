@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.10",
+ "versie": "1.8.8.11",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.10.zip",
- "sha256": "b98bde029493284d1cfea529e2ca58d7b0a7501386bb0e2c5ffa6a4704fe570e",
- "wijzigingen": "- Offerte: de uitlijning van \"Fase: 2 weken\" werkt nu ook in opsommingen die als onderdeel/regel in de offerte staan (niet alleen in het veld Planning)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.11.zip",
+ "sha256": "f8167ac97f1339491b4ede6ec878a024a938b313512161f832c74d5eb00c492f",
+ "wijzigingen": "- Dashboard: onder elke grafiek staat nu een legenda met uitleg van de kleuren.\n- Dashboard: het cumulatieve resultaat wordt getoond t.o.v. vorig jaar (tweede lijn), en de tegel \"Resultaat t/m ...\" toont het resultaat van vorig jaar."
 }
