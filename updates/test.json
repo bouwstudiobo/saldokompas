@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.5",
+ "versie": "1.8.9.6",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.5.zip",
- "sha256": "a7156806d3b4f7941fc7076f6521c09674ff1afd8d68dbd7e81c9290ac427e05",
- "wijzigingen": "- Rode waarschuwingsbalk bovenaan elke pagina zolang er geen back-up is ingesteld op een andere schijf (of USB-stick of NAS) dan waar het programma zijn gegevens bewaart. De balk is niet weg te drukken en verdwijnt vanzelf zodra de back-upmap goed staat."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.6.zip",
+ "sha256": "d3c2510e70c705b846662e95c866241f9aca6befa02688a67faa933e5b839757",
+ "wijzigingen": "- De rode back-upbalk heeft een link \"Klik hier om het in te stellen\" naar de back-upinstellingen."
 }
