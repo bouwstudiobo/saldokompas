@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.16",
+ "versie": "1.8.8.17",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.16.zip",
- "sha256": "350e1b263cf97b29fe6c24d72129e9d162b8bdb694f9ba453eaa0b0b4627458f",
- "wijzigingen": "- Offerte: \"Acceptatie ongedaan maken\" is alleen zichtbaar en mogelijk als testversies aan staan (betaversie); gewone gebruikers kunnen een geaccepteerde offerte niet terugzetten."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.17.zip",
+ "sha256": "d078e8d05bf380490fb2dbcb7ce01cedd5babd8e98afd9287d7350695c04ffef",
+ "wijzigingen": "- \"Testversies\" heten voortaan \"Betaversies\" (knop, melding en label in Instellingen > Programma-update)."
 }
