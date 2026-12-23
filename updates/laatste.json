@@ -1,0 +1,7 @@
+{
+ "versie": "1.8.6",
+ "datum": "2026-12-22",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.6.zip",
+ "sha256": "107ee4960176942a6df5517d47ce92603f6f4e291812e2d7935a032c33767273",
+ "wijzigingen": "- Opgelost: een auditfile uit dit programma kon niet weer ingelezen worden als twee boekingen hetzelfde nummer hadden (melding \"UNIQUE constraint failed\"). De boekingen in de export krijgen nu een doorlopend nummer."
+}
