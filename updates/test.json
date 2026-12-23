@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.18",
+ "versie": "1.8.9.19",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.18.zip",
- "sha256": "018546dba802f67076be3557016ea89663b8f0711abca36a31ec9b50b730305b",
- "wijzigingen": "- Gebruiksrechten: na een update begint het scherm met een korte verontschuldiging dat we je hier duidelijk op willen wijzen."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.19.zip",
+ "sha256": "bde47bb54915f84345567d8f29aef45ac19c29b0a6073993e1dd151dd3dcf099",
+ "wijzigingen": "- Nieuw: Inkoopfacturen (menu Inkoop). Voeg één of meer PDF's van leveranciers toe; SaldoKompas leest leverancier, IBAN, btw-nummer, factuurnummer, datum, vervaldatum, totaal en btw uit de tekst in de PDF en doet een voorstel. Jij controleert, kiest de kostenrekening en boekt (kosten, voorbelasting en crediteuren). Een bekende leverancier krijgt dezelfde rekening als de vorige keer. Een creditnota boek je met een negatief bedrag.\n- Bankafschrift verwerken: bij een uitgave die bij een geboekte inkoopfactuur hoort (bedrag en IBAN of factuurnummer) verschijnt een voorstel om de betaling te boeken; crediteuren staat daarna weer op nul.\n- De PDF's van inkoopfacturen zitten in de back-up."
 }
