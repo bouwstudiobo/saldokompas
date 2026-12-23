@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.6",
+ "versie": "1.8.9.7",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.6.zip",
- "sha256": "d3c2510e70c705b846662e95c866241f9aca6befa02688a67faa933e5b839757",
- "wijzigingen": "- De rode back-upbalk heeft een link \"Klik hier om het in te stellen\" naar de back-upinstellingen."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.7.zip",
+ "sha256": "b61551be790b700e19d000e3e208f806c6566907951c309d329932ebaa07a3f3",
+ "wijzigingen": "- Updates: het programma kan het updatebestand ook bij de GitHub Release ophalen (anonieme downloadtelling) en valt terug op de gewone link als dat bestand er niet is. De controle met het controlegetal blijft gelijk."
 }
