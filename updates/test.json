@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.5",
+ "versie": "1.8.8.6",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.5.zip",
- "sha256": "074b90125cf1b06f5f9b7cdc9fb79c811263746872fcab5e07e12a17b577ed27",
- "wijzigingen": "- Testversie: een opsomming met een streepje of bolletje gevolgd door een tab (zoals uit Word geplakt) wordt nu ook als opsomming herkend, in plaats van aan elkaar geplakt."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.6.zip",
+ "sha256": "a5c9becd95d16eec64be7f8c008350d1c20539d2b9f2422b489f1019ce5f84d9",
+ "wijzigingen": "- Testversie: in offertes staat er nu ruimte tussen een opsomming en de alinea eronder (bijvoorbeeld Oplevercriterium), ook als je er zelf een witregel tussen zette.\n- Testversie: bij Instellingen bedrijf, tabblad Briefpapier en handtekening, kun je een ander briefpapier instellen voor het tweede blad en verder van facturen en offertes. Zonder dat bestand krijgen alle pagina's hetzelfde briefpapier."
 }
