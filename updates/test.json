@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.6",
+ "versie": "1.8.8.7",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.6.zip",
- "sha256": "a5c9becd95d16eec64be7f8c008350d1c20539d2b9f2422b489f1019ce5f84d9",
- "wijzigingen": "- Testversie: in offertes staat er nu ruimte tussen een opsomming en de alinea eronder (bijvoorbeeld Oplevercriterium), ook als je er zelf een witregel tussen zette.\n- Testversie: bij Instellingen bedrijf, tabblad Briefpapier en handtekening, kun je een ander briefpapier instellen voor het tweede blad en verder van facturen en offertes. Zonder dat bestand krijgen alle pagina's hetzelfde briefpapier."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.7.zip",
+ "sha256": "06120ea77ba67f391613d42635110d84c16cf6a44289bf21aa960741c083d73e",
+ "wijzigingen": "- Testversie: het menu-item Instellingen bedrijf heet nu Instellingen.\n- Testversie: de handtekeningen (voor facturen en voor offertes) staan nu op het tabblad E-mailadressen, onder de e-mailadressen. Het tabblad Briefpapier en handtekening heet nu Briefpapier en huisstijl."
 }
