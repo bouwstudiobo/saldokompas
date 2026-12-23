@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.13",
+ "versie": "1.8.9.14",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.13.zip",
- "sha256": "02ffa2b6aff26d53adb866fa99cad8cbf8bf78ccaa0ba7aa8090aa60fabb1cb5",
- "wijzigingen": "- Over SaldoKompas, tabblad Hoe het is ontstaan: toelichting dat het bedrijf al al tientallen jaren bestaat en het programma als dank aan opdrachtgevers en relaties, en voor kleine mkb-bedrijven, gratis beschikbaar is, met een bijdrageknop."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.14.zip",
+ "sha256": "6833381b0ef7b333bcb01ff049a666ca0908abf8c6298cd5a9ce977656d7bc9f",
+ "wijzigingen": "- Over SaldoKompas: het aantal jaren dat het bedrijf bestaat telt nu hele jaren (vanaf 21 december 1999) in plaats van kalenderjaren."
 }
