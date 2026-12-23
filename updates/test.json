@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.15",
+ "versie": "1.8.9.16",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.15.zip",
- "sha256": "5d29ca3515d4afa1a73060265c900293b2d1ab5b749065d3a240a65795f0b08b",
- "wijzigingen": "- Over SaldoKompas: de tekst zegt nu dat het programma op je eigen Windows-computer draait."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.16.zip",
+ "sha256": "9c5534c1890bc96a39c6364887b1e8302419f5388fee5359040903e117ec321a",
+ "wijzigingen": "- Gebruiksrechten: na het toevoegen van het eerste bedrijf, en na een update zolang er nog geen akkoord is, verschijnt het scherm Gebruiksrechten. Zonder vinkje bij akkoord kun je het programma niet gebruiken. Het akkoord (met datum en versie) wordt lokaal bewaard."
 }
