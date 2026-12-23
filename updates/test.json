@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.15",
+ "versie": "1.8.8.16",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.15.zip",
- "sha256": "d1c8961c4397a767fa6c372e5a5624873d6765c124914f4befb74facc257e724",
- "wijzigingen": "- Offerte: \"Acceptatie ongedaan maken\" (terug naar verzonden), zolang er nog geen factuur of conceptfactuur uit is gemaakt.\n- Offerte: een afgewezen offerte kan direct op geaccepteerd gezet worden (\"Toch geaccepteerd\")."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.16.zip",
+ "sha256": "350e1b263cf97b29fe6c24d72129e9d162b8bdb694f9ba453eaa0b0b4627458f",
+ "wijzigingen": "- Offerte: \"Acceptatie ongedaan maken\" is alleen zichtbaar en mogelijk als testversies aan staan (betaversie); gewone gebruikers kunnen een geaccepteerde offerte niet terugzetten."
 }
