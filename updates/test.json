@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.11",
+ "versie": "1.8.8.12",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.11.zip",
- "sha256": "f8167ac97f1339491b4ede6ec878a024a938b313512161f832c74d5eb00c492f",
- "wijzigingen": "- Dashboard: onder elke grafiek staat nu een legenda met uitleg van de kleuren.\n- Dashboard: het cumulatieve resultaat wordt getoond t.o.v. vorig jaar (tweede lijn), en de tegel \"Resultaat t/m ...\" toont het resultaat van vorig jaar."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.12.zip",
+ "sha256": "dff6a28d99ee3a2287e848f67e7dbb1c31fc9d2b17ea912b01bbb48c78eb3216",
+ "wijzigingen": "- Fout opgelost: een offerte per e-mail versturen gaf \"Er ging iets mis\" (onverwacht argument 'bijlage_ids')."
 }
