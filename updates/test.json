@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.2",
+ "versie": "1.8.8.3",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.2.zip",
- "sha256": "184d8e4ff574a23316cea45343019e69ca25c2883ea6dc788e95b748a305643a",
- "wijzigingen": "- Testversie: de gekleurde lijn naast het blok met factuurnummer, bedrag en IBAN in e-mails is per bedrijf in te stellen, bij Instellingen bedrijf onder Lettertype en kleur (Kleur van de lijn in e-mails)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.3.zip",
+ "sha256": "8b627958e600cee8b92c8a06b70ebede202da673c0c95edc708053311061df5b",
+ "wijzigingen": "- Testversie: de lijn naast het gegevensblok in e-mails heet nu Accentkleur in e-mails en is standaard zwart."
 }
