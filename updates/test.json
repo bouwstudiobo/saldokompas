@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.26",
+ "versie": "1.8.9.27",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.26.zip",
- "sha256": "0d391a7b0567386ab592e19493476a3613ee918df57fa954c387d77aafc252f5",
- "wijzigingen": "- Menu: Over SaldoKompas staat los onderaan en is altijd zichtbaar, niet meer in een uitklapbaar onderdeel."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.27.zip",
+ "sha256": "7fb33799a8bc6255111ee8a8b68410d9de68cb6ea615f5f22e71f72b4b65e3da",
+ "wijzigingen": "- Menu: Over SaldoKompas staat uitgelijnd met de kopjes van de menuonderdelen, in wit, en de pijltjes bij de kopjes zijn groter."
 }
