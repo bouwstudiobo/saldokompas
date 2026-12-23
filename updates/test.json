@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.1",
+ "versie": "1.8.9.2",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.1.zip",
- "sha256": "de0689e2bda49b2281536cfe6a61ed7584ca8debcfad01128abc4fb13efd2f68",
- "wijzigingen": "- Offerte: voorbeeldteksten in de invoervelden (onderdelenbibliotheek, planning) en de standaardtekst van de offertebrief zijn algemeen gemaakt, zonder voorbeelden uit één branche."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.2.zip",
+ "sha256": "07a577c2a1cb6cd2c1d3f4acc481957e5069e9b94fe3670f9503f743bda3f01f",
+ "wijzigingen": "- Offertes: de opmaak van het offertenummer is per bedrijf te kiezen bij Instellingen: jaar en volgnummer (2026-001) of datum en volgnummer van die dag (261223-01). Bestaande nummers veranderen niet."
 }
