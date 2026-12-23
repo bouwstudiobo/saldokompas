@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.3",
+ "versie": "1.8.8.4",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.3.zip",
- "sha256": "8b627958e600cee8b92c8a06b70ebede202da673c0c95edc708053311061df5b",
- "wijzigingen": "- Testversie: de lijn naast het gegevensblok in e-mails heet nu Accentkleur in e-mails en is standaard zwart."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.4.zip",
+ "sha256": "4b1dbd447661ec8c887414f225b467f376a88c96242cfbc91c8fdb90fd724c44",
+ "wijzigingen": "- Testversie: opsommingen in offertes (sjabloon Werkzaamheden) hebben een streepje in plaats van een bolletje, in de pdf en op het scherm."
 }
