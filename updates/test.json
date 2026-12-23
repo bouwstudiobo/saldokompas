@@ -1,7 +1,7 @@
 {
- "versie": "1.8.8.7",
+ "versie": "1.8.8.8",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.7.zip",
- "sha256": "06120ea77ba67f391613d42635110d84c16cf6a44289bf21aa960741c083d73e",
- "wijzigingen": "- Testversie: het menu-item Instellingen bedrijf heet nu Instellingen.\n- Testversie: de handtekeningen (voor facturen en voor offertes) staan nu op het tabblad E-mailadressen, onder de e-mailadressen. Het tabblad Briefpapier en handtekening heet nu Briefpapier en huisstijl."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.8.zip",
+ "sha256": "d5e6fd745450c3d5de67272fad1e5cd565e739f819afe4b69c7ab8acd3e0a2aa",
+ "wijzigingen": "- Testversie: in offertes staat na elk honorariumblok een witregel, vóór het volgende onderdeel."
 }
