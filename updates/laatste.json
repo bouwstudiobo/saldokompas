@@ -1,7 +1,7 @@
 {
- "versie": "1.8.7",
+ "versie": "1.8.8",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.7.zip",
- "sha256": "129ae8604bdbf4711d6edf5dc7017ea525cfa0c12e7519e3c2d73d1e01c8d55a",
- "wijzigingen": "- De updatecontrole kijkt voortaan op GitHub (github.com/bouwstudiobo/saldokompas) in plaats van op de website."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.8.zip",
+ "sha256": "72928a169acf52855740a37a6b3e5c906eae0a50226edc6d259a71772c5ea986",
+ "wijzigingen": "- Een nieuwe installatie controleert bij de eerste keer starten meteen of er een nieuwere versie is, installeert die en start daarna vanzelf opnieuw.\n- Daarna wordt een nieuwe versie automatisch gedownload en klaargezet (met vooraf een kopie van de database) en geïnstalleerd bij de eerstvolgende keer starten. Uitzetten kan bij Programma-update, met Automatisch klaarzetten uitzetten."
 }
