@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.20",
+ "versie": "1.8.9.21",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.20.zip",
- "sha256": "0339700f27dc64d03f472772a18fe8ebea75f8c30f44c064820119a9a144a4cb",
- "wijzigingen": "- Nieuw: lijst met crediteuren (menu Inkoop → Crediteuren): naam, IBAN, btw-nummer, KvK, aantal inkoopfacturen en wat je nog moet betalen. Een crediteur kun je ook zelf toevoegen of aanpassen.\n- Startscherm: het blok Ontvangen verwijst nu naar de inkoopfacturen en de crediteuren."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.21.zip",
+ "sha256": "fa360b851d8fe7a6a49b8cef283896bf74c7090d01cc6719f91d076c3adef237",
+ "wijzigingen": "- Inkoopfacturen uit e-mail: per bedrijf (Instellingen, tabblad E-mail) kun je PDF-bijlagen uit het postvak laten ophalen. Ze komen als concept bij Inkoop → Inkoopfacturen, met afzender en onderwerp erbij. Bij Microsoft 365 gaat dit via de bestaande koppeling met extra leesrechten (koppel opnieuw met \"Ook e-mail lezen\"); bij een gewone mailserver via IMAP. Het postvak wordt alleen gelezen. Het programma controleert elk kwartier en er is een knop \"Nu ophalen uit e-mail\". Alleen berichten vanaf de ingestelde datum tellen mee."
 }
