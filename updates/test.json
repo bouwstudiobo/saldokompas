@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.31",
+ "versie": "1.8.9.32",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.31.zip",
- "sha256": "1057998807cb99cacfe27f48525ef33cc255650de2aba1ec8aeb577f065286bf",
- "wijzigingen": "- Inkoopfacturen uit e-mail (Microsoft 365): de melding \"restriction or sort order is too complex\" is opgelost."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.32.zip",
+ "sha256": "2e455dfe6807a649233a598a0826a53501a196b910ed523ddc0949f1214a7606",
+ "wijzigingen": "- Programma-update (Instellingen, Algemeen en back-up): het scherm is eenvoudiger. De knoppen voor automatisch controleren en automatisch klaarzetten zijn weggehaald. Je klikt op Nu controleren; is er een nieuwe versie, dan is er één knop Downloaden en bijwerken die alles in één keer doet."
 }
