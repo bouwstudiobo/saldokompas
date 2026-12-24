@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.36",
+ "versie": "1.8.10.1",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.36.zip",
- "sha256": "05c2d216d3543cb1cdc3318e65a2dada4bd2a3a464a73ab5b00d4cecf8dafa6a",
- "wijzigingen": "- Een eigen pictogram voor de snelkoppeling op het beginscherm van een iPad of iPhone (Deel, Zet op beginscherm), in plaats van een letter."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.1.zip",
+ "sha256": "de58c5441848e7d459e8a2b777b67c032406d7c2d31f2e190a8f8c291e40a60b",
+ "wijzigingen": "- Betaversie: Taken op de startpagina toont ook inkoop: facturen die je nog moet controleren en boeken, en geboekte facturen die binnen 7 dagen vervallen of al vervallen zijn (rood)."
 }
