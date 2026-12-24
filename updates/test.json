@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.35",
+ "versie": "1.8.9.36",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.35.zip",
- "sha256": "f668f4d00a95756326307ed675f2e421b062df8c342a646989c4089c53f01b58",
- "wijzigingen": "- Menu: alle onderdelen staan standaard open. Je kunt ze nog steeds elk apart inklappen met een klik op de kop; het programma onthoudt wat je dichtklapt. Het onderdeel van de pagina waar je bent blijft open."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.36.zip",
+ "sha256": "05c2d216d3543cb1cdc3318e65a2dada4bd2a3a464a73ab5b00d4cecf8dafa6a",
+ "wijzigingen": "- Een eigen pictogram voor de snelkoppeling op het beginscherm van een iPad of iPhone (Deel, Zet op beginscherm), in plaats van een letter."
 }
