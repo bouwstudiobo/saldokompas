@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.34",
+ "versie": "1.8.9.35",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.34.zip",
- "sha256": "98658dd669b538a5a7ca3ee47f376d1723549638c7df8ab7761d524b909f79b9",
- "wijzigingen": "- Alleen in betaversies: inkoopfacturen kun je verwijderen om te testen, ook als ze al geboekt zijn (met hun boeking). Een factuur die uit e-mail kwam, wordt bij het volgende ophalen opnieuw binnengehaald (de datum bij Ophalen vanaf gaat daarvoor zo nodig terug). Betaalde facturen kunnen niet worden verwijderd."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.35.zip",
+ "sha256": "f668f4d00a95756326307ed675f2e421b062df8c342a646989c4089c53f01b58",
+ "wijzigingen": "- Menu: alle onderdelen staan standaard open. Je kunt ze nog steeds elk apart inklappen met een klik op de kop; het programma onthoudt wat je dichtklapt. Het onderdeel van de pagina waar je bent blijft open."
 }
