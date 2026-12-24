@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.8",
+ "versie": "1.8.10.9",
  "datum": "2026-12-24",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.8.zip",
- "sha256": "9c4f998baedd12dd12afbf5070200be701854469dbd0aea0f1475be9522e0098",
- "wijzigingen": "- Betaversie: bij Afschrift invoeren kun je een regel koppelen aan een openstaande verkoopfactuur (ontvangst) of geboekte inkoopfactuur (betaling). De betaling wordt geboekt op de bank of kas die je kiest en de factuur gaat dicht. Een verkoopfactuur kan ook gedeeltelijk betaald worden; bij een inkoopfactuur moet het bedrag gelijk zijn aan het totaal. Ongedaan maken zet de factuur weer open."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.9.zip",
+ "sha256": "1b713ac96bc3d490ed4c0b74c970e2beb1597134201ba4ab9e0860df67753f41",
+ "wijzigingen": "- Betaversie: de rekening 1746 Nog te betalen kosten wordt automatisch toegevoegd aan bestaande bedrijven (voor boekingen per 31 december met terugboeking in het Memoriaal)."
 }
