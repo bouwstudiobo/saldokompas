@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.33",
+ "versie": "1.8.9.34",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.33.zip",
- "sha256": "fde05c7991be9f680ee783d4443a575378f4346ec3549ca06974f575c1989d1a",
- "wijzigingen": "- Inkoopfacturen: betere herkenning van PDF's waarin de labels (Datum, Factuurnummer, Totaal incl. BTW) los van de waarden staan: factuurnummer, datum, vervaldatum, totaal en btw worden nu goed gelezen. Een kolomkop of je eigen bedrijfsnaam wordt niet meer als leverancier genomen; staat de naam niet in de PDF-tekst, dan wordt de naam van de afzender van de e-mail gebruikt."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.34.zip",
+ "sha256": "98658dd669b538a5a7ca3ee47f376d1723549638c7df8ab7761d524b909f79b9",
+ "wijzigingen": "- Alleen in betaversies: inkoopfacturen kun je verwijderen om te testen, ook als ze al geboekt zijn (met hun boeking). Een factuur die uit e-mail kwam, wordt bij het volgende ophalen opnieuw binnengehaald (de datum bij Ophalen vanaf gaat daarvoor zo nodig terug). Betaalde facturen kunnen niet worden verwijderd."
 }
