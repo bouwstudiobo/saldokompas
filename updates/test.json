@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.1",
+ "versie": "1.8.10.2",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.1.zip",
- "sha256": "de58c5441848e7d459e8a2b777b67c032406d7c2d31f2e190a8f8c291e40a60b",
- "wijzigingen": "- Betaversie: Taken op de startpagina toont ook inkoop: facturen die je nog moet controleren en boeken, en geboekte facturen die binnen 7 dagen vervallen of al vervallen zijn (rood)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.2.zip",
+ "sha256": "3449c642e56b459512ed685bdb24ac9ef1dd6de51a537bd4f794cc42092e20f9",
+ "wijzigingen": "- Betaversie: Memoriaal (menu Bank). Handmatig boeken met meerdere regels (debet en credit, moet in evenwicht zijn), bijvoorbeeld voor afschrijvingen, correcties en nog te betalen posten. Met de keuze om de boeking automatisch terug te boeken op 1 januari van het volgende jaar. Ongedaan maken kan als \"boekingen wijzigen\" aanstaat."
 }
