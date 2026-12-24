@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.3",
+ "versie": "1.8.10.4",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.3.zip",
- "sha256": "491357340116d82706015a56ace52a85e82ad4f1d798710b68817d3c1ebf2646",
- "wijzigingen": "- Betaversie: in het Memoriaal meer ruimte tussen de datum en de omschrijving."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.4.zip",
+ "sha256": "ee7ffe499af0c36de5a4f4bcfc7b94ef451cef49dc610ddef8f37bb2bba2d5e3",
+ "wijzigingen": "- Betaversie: in het Memoriaal kun je \"Met btw\" aanzetten. Je kiest dan per regel een btw-code; het bedrag is inclusief btw en de btw komt op de btw-rekening, zodat de boeking meetelt in de btw-aangifte. Uit werkt het zoals eerst."
 }
