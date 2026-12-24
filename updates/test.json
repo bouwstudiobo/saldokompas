@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.32",
+ "versie": "1.8.9.33",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.32.zip",
- "sha256": "2e455dfe6807a649233a598a0826a53501a196b910ed523ddc0949f1214a7606",
- "wijzigingen": "- Programma-update (Instellingen, Algemeen en back-up): het scherm is eenvoudiger. De knoppen voor automatisch controleren en automatisch klaarzetten zijn weggehaald. Je klikt op Nu controleren; is er een nieuwe versie, dan is er één knop Downloaden en bijwerken die alles in één keer doet."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.33.zip",
+ "sha256": "fde05c7991be9f680ee783d4443a575378f4346ec3549ca06974f575c1989d1a",
+ "wijzigingen": "- Inkoopfacturen: betere herkenning van PDF's waarin de labels (Datum, Factuurnummer, Totaal incl. BTW) los van de waarden staan: factuurnummer, datum, vervaldatum, totaal en btw worden nu goed gelezen. Een kolomkop of je eigen bedrijfsnaam wordt niet meer als leverancier genomen; staat de naam niet in de PDF-tekst, dan wordt de naam van de afzender van de e-mail gebruikt."
 }
