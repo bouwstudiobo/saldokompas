@@ -2,7 +2,7 @@
  "versie": "1.8.10",
  "datum": "2026-12-23",
  "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.zip",
- "sha256": "691033e7084eeb3aef50f160c92a1cd3c9c919dff134d004cc46ec23bc139750",
+ "sha256": "fa713426d621c6033e3d8c3be47998bec47e6fcba9689b6363264217ed258f88",
  "wijzigingen": "- Nieuw: Inkoopfacturen (menu Inkoop). Voeg PDF's van leveranciers toe of laat ze uit je postvak ophalen (Microsoft 365 of IMAP, alleen lezen). SaldoKompas leest leverancier, factuurnummer, datum, totaal en btw uit de PDF en doet een voorstel; jij controleert en boekt. Met een lijst van crediteuren en een betaalvoorstel bij het verwerken van een bankafschrift.\n- Nieuw: Gebruiksrechten. Na het toevoegen van het eerste bedrijf en na een update verschijnt eenmalig het scherm Gebruiksrechten; zonder akkoord kun je het programma niet gebruiken.\n- Startpagina: de tegel Overzicht is vervangen door Offertes. Bij Taken staan nu ook openstaande offertes en de btw-aangifte en -betaling van afgelopen kwartalen.\n- Offertes: instelbaar offertenummer per bedrijf, een referentie van de opdrachtgever die op de factuur komt, en een eigen briefpapier voor het tweede blad en verder.\n- Menu: groepen zijn in- en uitklapbaar (standaard open, je keuze wordt onthouden) en Over SaldoKompas staat als gewone menukeuze.\n- Programma-update: één knop \"Downloaden en bijwerken\".\n- Dashboard: legenda onder de grafieken en vergelijking met vorig jaar. Je kunt je gebruikersnaam en wachtwoord zelf wijzigen.\n- Rode waarschuwing zolang er geen back-up op een andere schijf is ingesteld.",
  "download_release": "https://github.com/bouwstudiobo/saldokompas/releases/download/v1.8.10/SaldoKompas-update-1.8.10.zip"
 }
