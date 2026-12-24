@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.28",
+ "versie": "1.8.9.29",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.28.zip",
- "sha256": "a5fe7d0ed55ac15b401338da033dbffe24fe9112d8308a5b009af7909ae33953",
- "wijzigingen": "- Menu: de tekst Over SaldoKompas is groter."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.29.zip",
+ "sha256": "0d18407b86f6a8e57e3c05a178fc28831a1e9bbc9cf4a9b86e6fb1e0dbba81ff",
+ "wijzigingen": "- Startpagina: de tegels staan in de volgorde Offertes, Versturen, Ontvangen, Taken.\n- Menu: Over SaldoKompas heeft dezelfde opmaak als de andere menuregels (tekstgrootte en gele streep als de pagina actief is)."
 }
