@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.30",
+ "versie": "1.8.9.31",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.30.zip",
- "sha256": "0a4a89270e32f50d8a754f98318eb037b3c4e3162dc20294e0bbf01200747fe4",
- "wijzigingen": "- Inkoopfacturen uit e-mail (Microsoft 365): de opgegeven map wordt nu ook gevonden als het een submap is, bijvoorbeeld Facturen onder Postvak IN. Hoofdletters maken niet uit."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.31.zip",
+ "sha256": "1057998807cb99cacfe27f48525ef33cc255650de2aba1ec8aeb577f065286bf",
+ "wijzigingen": "- Inkoopfacturen uit e-mail (Microsoft 365): de melding \"restriction or sort order is too complex\" is opgelost."
 }
