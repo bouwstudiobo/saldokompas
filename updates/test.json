@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.7",
+ "versie": "1.8.10.8",
  "datum": "2026-12-24",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.7.zip",
- "sha256": "e9bfd820992c94605354bb3e0f1014601879a11e763e75afd9291397803d0335",
- "wijzigingen": "- Betaversie: overal in het programma zijn invoervelden even hoog en loopt het datumveld niet meer over het veld ernaast (vooral zichtbaar op de iPad en in Safari)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.8.zip",
+ "sha256": "9c4f998baedd12dd12afbf5070200be701854469dbd0aea0f1475be9522e0098",
+ "wijzigingen": "- Betaversie: bij Afschrift invoeren kun je een regel koppelen aan een openstaande verkoopfactuur (ontvangst) of geboekte inkoopfactuur (betaling). De betaling wordt geboekt op de bank of kas die je kiest en de factuur gaat dicht. Een verkoopfactuur kan ook gedeeltelijk betaald worden; bij een inkoopfactuur moet het bedrag gelijk zijn aan het totaal. Ongedaan maken zet de factuur weer open."
 }
