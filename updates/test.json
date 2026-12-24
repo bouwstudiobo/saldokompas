@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.4",
+ "versie": "1.8.10.5",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.4.zip",
- "sha256": "ee7ffe499af0c36de5a4f4bcfc7b94ef451cef49dc610ddef8f37bb2bba2d5e3",
- "wijzigingen": "- Betaversie: in het Memoriaal kun je \"Met btw\" aanzetten. Je kiest dan per regel een btw-code; het bedrag is inclusief btw en de btw komt op de btw-rekening, zodat de boeking meetelt in de btw-aangifte. Uit werkt het zoals eerst."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.5.zip",
+ "sha256": "97705c95c6256bc345fb2311f56239131269f163160fc403c370be4863acfe0c",
+ "wijzigingen": "- Betaversie: Afschrift invoeren (menu Bank) voor papieren bankafschriften en kasmutaties. Per regel datum, omschrijving, tegenrekening, eventueel btw-code en bedrag af of bij; elke regel wordt direct geboekt. Met beginsaldo en eindsaldo als controle dat er niets is vergeten of verkeerd getypt. Ongedaan maken kan als \"boekingen wijzigen\" aanstaat.\n- Nieuwe standaardrekening 1746 Nog te betalen kosten (voor nieuwe bedrijven; bij bestaande bedrijven voeg je hem toe via het rekeningschema)."
 }
