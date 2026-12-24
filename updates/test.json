@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.9",
+ "versie": "1.8.10.10",
  "datum": "2026-12-24",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.9.zip",
- "sha256": "1b713ac96bc3d490ed4c0b74c970e2beb1597134201ba4ab9e0860df67753f41",
- "wijzigingen": "- Betaversie: de rekening 1746 Nog te betalen kosten wordt automatisch toegevoegd aan bestaande bedrijven (voor boekingen per 31 december met terugboeking in het Memoriaal)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.10.zip",
+ "sha256": "426ce1ced632ce850ad6393457b9a0c6c1b05c13a4832b44702301fb64a04b15",
+ "wijzigingen": "- Betaversie: Suggestie of probleem melden (Over SaldoKompas). Is e-mail ingesteld, dan staat er een invoerveld; je melding gaat met de bedrijfsnaam en het versienummer per e-mail naar de maker. Zonder ingestelde e-mail staat er alleen het e-mailadres."
 }
