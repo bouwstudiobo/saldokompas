@@ -1,7 +1,7 @@
 {
- "versie": "1.8.9.29",
+ "versie": "1.8.9.30",
  "datum": "2026-12-23",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.29.zip",
- "sha256": "0d18407b86f6a8e57e3c05a178fc28831a1e9bbc9cf4a9b86e6fb1e0dbba81ff",
- "wijzigingen": "- Startpagina: de tegels staan in de volgorde Offertes, Versturen, Ontvangen, Taken.\n- Menu: Over SaldoKompas heeft dezelfde opmaak als de andere menuregels (tekstgrootte en gele streep als de pagina actief is)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.9.30.zip",
+ "sha256": "0a4a89270e32f50d8a754f98318eb037b3c4e3162dc20294e0bbf01200747fe4",
+ "wijzigingen": "- Inkoopfacturen uit e-mail (Microsoft 365): de opgegeven map wordt nu ook gevonden als het een submap is, bijvoorbeeld Facturen onder Postvak IN. Hoofdletters maken niet uit."
 }
