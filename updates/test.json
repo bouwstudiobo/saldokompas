@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.10",
- "datum": "2026-12-24",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.10.zip",
- "sha256": "426ce1ced632ce850ad6393457b9a0c6c1b05c13a4832b44702301fb64a04b15",
- "wijzigingen": "- Betaversie: Suggestie of probleem melden (Over SaldoKompas). Is e-mail ingesteld, dan staat er een invoerveld; je melding gaat met de bedrijfsnaam en het versienummer per e-mail naar de maker. Zonder ingestelde e-mail staat er alleen het e-mailadres."
+ "versie": "1.8.10.11",
+ "datum": "2026-12-25",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.11.zip",
+ "sha256": "80600367671a3f4c21d07eb9530dd3406c349db9356a0e1ca8a57ac4a8958976",
+ "wijzigingen": "- Betaversie: bij Alle facturen staan nu de kolommen Factuurbedrag, Ontvangen en Openstaand. Een betaalde factuur waarvan het ontvangen bedrag afwijkt (bijvoorbeeld een cent) wordt rood getoond."
 }
