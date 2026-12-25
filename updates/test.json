@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.17",
+ "versie": "1.8.10.18",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.17.zip",
- "sha256": "ccbcd2299de41b2dd5695d727a7f31baee274db5cbca14c8c22d75748d2c4a70",
- "wijzigingen": "- Betaversie: bij Memoriaal en Afschrift invoeren is het rekeningveld breder en staan de koppen Debet en Credit (Af en Bij) boven de invoervelden."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.18.zip",
+ "sha256": "0e7126fec56dcdb9239e4f528aa1641e6356eb89bbce9d8a1b2420f4778b014f",
+ "wijzigingen": "- Betaversie: memoriaalboekingen op de bank staan niet meer in de lijst \"In de boekhouding, niet op het bankafschrift\", maar in een apart uitklapbaar overzicht \"Handmatig geboekt op de bank\"."
 }
