@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.13",
+ "versie": "1.8.10.14",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.13.zip",
- "sha256": "84190aa0f037e2fa03c42d6a65939fae573ea75e3a8192239f7d03091d147a08",
- "wijzigingen": "- Betaversie: het grootboek per rekening toont nu ook het factuurnummer en de tegenrekening(en) van elke boeking."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.14.zip",
+ "sha256": "95b1b9c2ecf3ee46df08f3d2a7dcb57ca0b377b5738cd4a1c70433f6a8fc5636",
+ "wijzigingen": "- Betaversie: bij Memoriaal en Afschrift invoeren kies je een rekening nu door te typen. Een nummer (bijvoorbeeld 8140) of een deel van de naam is genoeg; de lijst komt vanzelf naar voren."
 }
