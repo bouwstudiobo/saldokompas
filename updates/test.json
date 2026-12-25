@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.14",
+ "versie": "1.8.10.15",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.14.zip",
- "sha256": "95b1b9c2ecf3ee46df08f3d2a7dcb57ca0b377b5738cd4a1c70433f6a8fc5636",
- "wijzigingen": "- Betaversie: bij Memoriaal en Afschrift invoeren kies je een rekening nu door te typen. Een nummer (bijvoorbeeld 8140) of een deel van de naam is genoeg; de lijst komt vanzelf naar voren."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.15.zip",
+ "sha256": "7688ec45452248e6bd0c57e68cf5411a0955d91349eb8d9c5b556501124576c5",
+ "wijzigingen": "- Betaversie: bij een verschil tussen banksaldo en boekhouding (pagina Bank) toont het programma nu mogelijke oorzaken: mutaties waarvan het bedrag afwijkt van de boeking, en plekken waar het saldo in het bankbestand niet aansluit."
 }
