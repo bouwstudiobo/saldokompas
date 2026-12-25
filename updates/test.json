@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.16",
+ "versie": "1.8.10.17",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.16.zip",
- "sha256": "241eb962e9a4fc1f94f3f36b540698da155e9d38af42de733c453509cec981e6",
- "wijzigingen": "- Betaversie: bij een verschil tussen banksaldo en boekhouding toont de pagina Bank nu ook het verloop: vanaf welke dag bank en boekhouding uiteenlopen."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.17.zip",
+ "sha256": "ccbcd2299de41b2dd5695d727a7f31baee274db5cbca14c8c22d75748d2c4a70",
+ "wijzigingen": "- Betaversie: bij Memoriaal en Afschrift invoeren is het rekeningveld breder en staan de koppen Debet en Credit (Af en Bij) boven de invoervelden."
 }
