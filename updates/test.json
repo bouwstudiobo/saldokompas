@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.12",
+ "versie": "1.8.10.13",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.12.zip",
- "sha256": "c5d32f34a4a0f58a45e39f80c8c1d441da5950a9e009d970333b9841fb217d7a",
- "wijzigingen": "- Betaversie: grootboek per rekening. Klik in Balans, Resultaat, Saldibalans of Rekeningschema op een rekening en je ziet alle boekingen erop in het gekozen jaar, met lopend saldo. Een boeking uit een factuur, betaling of inkoopfactuur opent die factuur."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.13.zip",
+ "sha256": "84190aa0f037e2fa03c42d6a65939fae573ea75e3a8192239f7d03091d147a08",
+ "wijzigingen": "- Betaversie: het grootboek per rekening toont nu ook het factuurnummer en de tegenrekening(en) van elke boeking."
 }
