@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.15",
+ "versie": "1.8.10.16",
  "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.15.zip",
- "sha256": "7688ec45452248e6bd0c57e68cf5411a0955d91349eb8d9c5b556501124576c5",
- "wijzigingen": "- Betaversie: bij een verschil tussen banksaldo en boekhouding (pagina Bank) toont het programma nu mogelijke oorzaken: mutaties waarvan het bedrag afwijkt van de boeking, en plekken waar het saldo in het bankbestand niet aansluit."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.16.zip",
+ "sha256": "241eb962e9a4fc1f94f3f36b540698da155e9d38af42de733c453509cec981e6",
+ "wijzigingen": "- Betaversie: bij een verschil tussen banksaldo en boekhouding toont de pagina Bank nu ook het verloop: vanaf welke dag bank en boekhouding uiteenlopen."
 }
