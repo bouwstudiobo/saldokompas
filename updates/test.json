@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.25",
+ "versie": "1.8.10.26",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.25.zip",
- "sha256": "a5274de9f1e64adb8d6668521cc564f4c17ea95eca0766343cb285ab3230d2ec",
- "wijzigingen": "- Nieuw rapport Grootboekmutaties (menu Rapporten): alle mutaties per grootboekrekening in een door jou gekozen reeks, bijvoorbeeld rekening 30 tot en met 1100, per jaar. Met afdrukken, Excel en CSV, optioneel elke rekening op een nieuwe pagina en optioneel ook rekeningen zonder mutaties."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.26.zip",
+ "sha256": "ae5337adcb56962303420eddc2195ad940dc079b46e92c8edf5a010c94316f36",
+ "wijzigingen": "- Extra bankrekeningen staan nu in Instellingen boven de schaduwadministratie-opties."
 }
