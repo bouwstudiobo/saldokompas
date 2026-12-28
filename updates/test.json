@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.24",
+ "versie": "1.8.10.25",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.24.zip",
- "sha256": "7b6d1a33e7a125a5efabbd7d347452fe4dc94906590b7b4b3e83db387b06249b",
- "wijzigingen": "- Bank importeren gaat nu met een CAMT.053-bestand (xml), dat vrijwel elke bank kan exporteren (Rabobank, ING, ABN AMRO, Bunq, SNS, Triodos). Het importscherm legt uit hoe. Een Rabobank-csv blijft werken.\n- Meerdere bankrekeningen per bedrijf: bij Instellingen onder Extra bankrekeningen voeg je met het plusje een rekening toe (naam, IBAN, grootboekrekening of een nieuwe aanmaken). De bankpagina krijgt een tab per rekening, een bankbestand wordt aan de rekening gekoppeld op basis van het IBAN, en boekingen lopen via de juiste grootboekrekening. Ook de tegels bij Kas en bank tonen alle bankrekeningen.\n\n# Wijzigingen"
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.25.zip",
+ "sha256": "a5274de9f1e64adb8d6668521cc564f4c17ea95eca0766343cb285ab3230d2ec",
+ "wijzigingen": "- Nieuw rapport Grootboekmutaties (menu Rapporten): alle mutaties per grootboekrekening in een door jou gekozen reeks, bijvoorbeeld rekening 30 tot en met 1100, per jaar. Met afdrukken, Excel en CSV, optioneel elke rekening op een nieuwe pagina en optioneel ook rekeningen zonder mutaties."
 }
