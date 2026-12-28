@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.32",
+ "versie": "1.8.10.33",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.32.zip",
- "sha256": "3e1df70d224f0e116defe759bdd43985d676b5c927633237c934c57bfbf43776",
- "wijzigingen": "- Jaar afsluiten (Rapporten, Jaarafsluiting): bewust een boekjaar afsluiten. Het resultaat van het jaar wordt op 31 december naar een eigen-vermogenrekening geboekt die je bij het afsluiten kiest (dagboek AFS); daarna kan er niet meer in dat jaar geboekt worden. Concepten met een datum in dat jaar moeten eerst afgehandeld zijn. De winst- en verliesrekening, saldibalans en jaarrekening blijven het resultaat van dat jaar tonen; de balans en het volgende jaar gebruiken de afsluiting.\n- Heropenen: alleen een beheerder kan een afgesloten jaar heropenen (de afsluitboeking verdwijnt weer). Bij Gebruikers kun je per gebruiker beheerdersrechten geven of weghalen, bijvoorbeeld aan je boekhouder. Het beheerderswachtwoord (en inloggen met gezicht) heeft altijd beheerdersrechten."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.33.zip",
+ "sha256": "3dbfd39fca2d70b9f8e0430f22980aac4a9ca5134fe534e79a573309341d4119",
+ "wijzigingen": "- Overdracht (menu Overdracht): de eigenaar stuurt de administratie als bestand naar een boekhouder of collega die ook SaldoKompas heeft, en ontvangt hem later terug. Een beheerder kiest of alles bij hem op slot gaat (eenvoudigst) of alleen bepaalde boekjaren (bijvoorbeeld 2026 afsluiten door de boekhouder, terwijl de eigenaar in 2027 doorboekt). De ontvanger mag dan alleen in die jaren boeken; bij terugkomst worden die nieuwe boekingen (ook het afsluiten of heropenen van het jaar) samengevoegd. Na het terugsturen staat de administratie bij de ontvanger op slot.\n- Terughalen: een beheerder kan de administratie altijd terughalen; een bestand dat de ontvanger daarna nog terugstuurt wordt geweigerd. Mailwachtwoorden en mailkoppelingen gaan niet mee naar de ontvanger."
 }
