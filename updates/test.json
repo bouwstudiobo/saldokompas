@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.18",
- "datum": "2026-12-25",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.18.zip",
- "sha256": "0e7126fec56dcdb9239e4f528aa1641e6356eb89bbce9d8a1b2420f4778b014f",
- "wijzigingen": "- Betaversie: memoriaalboekingen op de bank staan niet meer in de lijst \"In de boekhouding, niet op het bankafschrift\", maar in een apart uitklapbaar overzicht \"Handmatig geboekt op de bank\"."
+ "versie": "1.8.10.19",
+ "datum": "2026-12-28",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.19.zip",
+ "sha256": "b69c409d3461928a69fb0b1962e0b267ea6e8bca67399b6e78dda35be5e621b8",
+ "wijzigingen": "- Betaversie: de donatieknop opent een nieuwe Mollie-betaallink met het SaldoKompas-logo en de oranje betaalknop op de checkout."
 }
