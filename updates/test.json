@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.30",
+ "versie": "1.8.10.31",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.30.zip",
- "sha256": "d273c6a92eb095c19074258d07a1daf944643eee8093144b213c9980e2db19f3",
- "wijzigingen": "- Klaarzetten: heeft een concept een factuurdatum in de toekomst, dan is dat automatisch de verzenddatum bij Controleren en versturen. De pdf-voorbeeld toont dan ook die datum."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.31.zip",
+ "sha256": "7d97a17f9c2e981f57294c706d2a02fa51ba91210abb2e353082b3006fa40296",
+ "wijzigingen": "- Nieuw boekjaar: de balans loopt nu altijd door naar het volgende jaar. Zonder zelf ingevoerde beginbalans (een bedrijf dat in het programma begint) en met een auditfile die maar tot een bepaald jaar loopt, begon het volgende jaar eerder leeg. Nu start het jaar met de stand van het vorige, en de winst van eerdere jaren staat bij het eigen vermogen. Het grootboek per rekening gebruikt dezelfde regel voor het beginsaldo."
 }
