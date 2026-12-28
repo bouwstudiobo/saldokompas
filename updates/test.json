@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.27",
+ "versie": "1.8.10.28",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.27.zip",
- "sha256": "68ecef3a9e29ab9bc461d3fd70a97bf9315b171b8e6e4712767a807c073661f8",
- "wijzigingen": "- Inkoopfacturen kun je nu ook handmatig invoeren, zonder PDF: knop \"+ Handmatig invoeren\" bij Inkoopfacturen. Je vult leverancier, nummer, datum, bedrag en kostenrekening zelf in en boekt zoals gewoonlijk."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.28.zip",
+ "sha256": "5b441e3980d3a88a1401454634fa1d4199788e954e5a388f8c722c778adf462c",
+ "wijzigingen": "- Meerdere gebruikers: bij Instellingen, Algemeen en back-up, onder Gebruikers, maak je extra inlognamen met een eigen wachtwoord aan (bijvoorbeeld voor je boekhouder). Het beheerderswachtwoord blijft werken. Alle gebruikers hebben dezelfde rechten.\n- Logboek: elke wijziging wordt vastgelegd met de naam van de gebruiker, het bedrijf en het soort handeling (nooit de inhoud of wachtwoorden)."
 }
