@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.34",
+ "versie": "1.8.10.35",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.34.zip",
- "sha256": "395fc87f645913e42d1ca63246a85ed025648fbcd3ab8c1c9fc2c79a17e359f0",
- "wijzigingen": "- Overdracht zichtbaar: bij Jaarafsluiting staat een overgedragen jaar nu als \"Op slot: overgedragen aan …\" (zonder knop Jaar afsluiten), en bovenaan elke pagina staat een melding zolang er een overdracht loopt."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.35.zip",
+ "sha256": "aec04b02969b3a2d46cf861ee6ae717c8438e1bc0f86deff1338ea5fa0b3a608",
+ "wijzigingen": "- Overdracht per bedrijf: de overdracht geldt nu alleen voor het bedrijf waarin je werkt. Het bestand bevat alleen dat bedrijf (geen andere bedrijven, gebruikers, gezichten of mailgegevens) en de melding \"op slot\" staat alleen bij dat bedrijf; je andere bedrijven blijven gewoon open.\n- Bij terugontvangen komen alleen de nieuwe boekingen van de ontvanger (en het afsluiten of heropenen van een jaar) bij je terug. Andere wijzigingen van de ontvanger, zoals facturen en relaties, niet. Heb je met 1.8.10.33 of .34 al iets overgedragen: haal dat terug en draag het opnieuw over, want dat bestand bevatte alle bedrijven."
 }
