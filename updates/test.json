@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.29",
+ "versie": "1.8.10.30",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.29.zip",
- "sha256": "5cd2a41ee96e5ab5f6de0d573803717494053593f5061a26594418c864baeb60",
- "wijzigingen": "- Factuur klaarzetten voor een latere dag: bij Controleren en versturen kies je een verzenddatum (leeg = nu). Op die dag krijgt de factuur zijn nummer, wordt hij geboekt met die datum als factuurdatum en verstuurd. Tot dan blijft het een concept. Staat het programma die dag niet aan, dan gebeurt het zodra het weer draait (de factuurdatum blijft de geplande dag). Op de factuur zie je wat klaarstaat en kun je het annuleren; mislukt het mailen, dan volgt na een uur een nieuwe poging."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.30.zip",
+ "sha256": "d273c6a92eb095c19074258d07a1daf944643eee8093144b213c9980e2db19f3",
+ "wijzigingen": "- Klaarzetten: heeft een concept een factuurdatum in de toekomst, dan is dat automatisch de verzenddatum bij Controleren en versturen. De pdf-voorbeeld toont dan ook die datum."
 }
