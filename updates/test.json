@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.33",
+ "versie": "1.8.10.34",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.33.zip",
- "sha256": "3dbfd39fca2d70b9f8e0430f22980aac4a9ca5134fe534e79a573309341d4119",
- "wijzigingen": "- Overdracht (menu Overdracht): de eigenaar stuurt de administratie als bestand naar een boekhouder of collega die ook SaldoKompas heeft, en ontvangt hem later terug. Een beheerder kiest of alles bij hem op slot gaat (eenvoudigst) of alleen bepaalde boekjaren (bijvoorbeeld 2026 afsluiten door de boekhouder, terwijl de eigenaar in 2027 doorboekt). De ontvanger mag dan alleen in die jaren boeken; bij terugkomst worden die nieuwe boekingen (ook het afsluiten of heropenen van het jaar) samengevoegd. Na het terugsturen staat de administratie bij de ontvanger op slot.\n- Terughalen: een beheerder kan de administratie altijd terughalen; een bestand dat de ontvanger daarna nog terugstuurt wordt geweigerd. Mailwachtwoorden en mailkoppelingen gaan niet mee naar de ontvanger."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.34.zip",
+ "sha256": "395fc87f645913e42d1ca63246a85ed025648fbcd3ab8c1c9fc2c79a17e359f0",
+ "wijzigingen": "- Overdracht zichtbaar: bij Jaarafsluiting staat een overgedragen jaar nu als \"Op slot: overgedragen aan …\" (zonder knop Jaar afsluiten), en bovenaan elke pagina staat een melding zolang er een overdracht loopt."
 }
