@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.21",
+ "versie": "1.8.10.22",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.21.zip",
- "sha256": "ba5d0f488e7d813bd183d0cb988f616f81fd9fcdc8264467041f3c3fb1fae0ff",
- "wijzigingen": "- Betaversie: bij Over en Hoe het is ontstaan staat nu dat SaldoKompas sinds 2025 in ontwikkeling is."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.22.zip",
+ "sha256": "e2958eacb89cf48782613f4241e382e9b9c5dd7fb7fa544e4a1195eb8b0cc22d",
+ "wijzigingen": "- Betaversie: rapporten hebben de knoppen Afdrukken / pdf, Naar Excel en Naar CSV (saldibalans, balans, resultaat, winst- en verliesrekening, btw, grootboek per rekening en de factuurlijst). Bij afdrukken verdwijnen menu en knoppen en staan bedrijfsnaam en periode bovenaan; kies in het printvenster 'Opslaan als pdf' voor een pdf. In Excel staan bedragen en datums als echte getallen en datums.\n- Betaversie: bij het importeren van een auditfile volgt het grootboek nu de auditfile: de naam en indeling (balans of resultaat) van bestaande rekeningen worden overgenomen. Het resultaat toont het aantal gewijzigde rekeningen."
 }
