@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.36",
+ "versie": "1.8.11.1",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.36.zip",
- "sha256": "45ecb1861c9747c1d529adab0f4d33e1205db01c6ffa331f707cb2c66a68b28d",
- "wijzigingen": "- Overdracht ontvangen: het bedrijf uit het overdrachtsbestand komt nu erbij naast de bedrijven die je al hebt, in plaats van je eigen gegevens te vervangen. Bij het terugsturen worden de nummers weer teruggezet, zodat de eigenaar het bestand kan samenvoegen."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.1.zip",
+ "sha256": "f066d09908f74d3b24ed9410b6300cba5891bdca76e8b6af6b3f2bf0dfc4887a",
+ "wijzigingen": "- Overdracht ontvangen: opgelost dat het ontvangen of terugsturen van een bedrijf met een leveranciersrelatie uit een auditfile stopte met de fout \"UNIQUE constraint failed: leveranciers.administratie_id, leveranciers.xaf_id\"."
 }
