@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.31",
+ "versie": "1.8.10.32",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.31.zip",
- "sha256": "7d97a17f9c2e981f57294c706d2a02fa51ba91210abb2e353082b3006fa40296",
- "wijzigingen": "- Nieuw boekjaar: de balans loopt nu altijd door naar het volgende jaar. Zonder zelf ingevoerde beginbalans (een bedrijf dat in het programma begint) en met een auditfile die maar tot een bepaald jaar loopt, begon het volgende jaar eerder leeg. Nu start het jaar met de stand van het vorige, en de winst van eerdere jaren staat bij het eigen vermogen. Het grootboek per rekening gebruikt dezelfde regel voor het beginsaldo."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.32.zip",
+ "sha256": "3e1df70d224f0e116defe759bdd43985d676b5c927633237c934c57bfbf43776",
+ "wijzigingen": "- Jaar afsluiten (Rapporten, Jaarafsluiting): bewust een boekjaar afsluiten. Het resultaat van het jaar wordt op 31 december naar een eigen-vermogenrekening geboekt die je bij het afsluiten kiest (dagboek AFS); daarna kan er niet meer in dat jaar geboekt worden. Concepten met een datum in dat jaar moeten eerst afgehandeld zijn. De winst- en verliesrekening, saldibalans en jaarrekening blijven het resultaat van dat jaar tonen; de balans en het volgende jaar gebruiken de afsluiting.\n- Heropenen: alleen een beheerder kan een afgesloten jaar heropenen (de afsluitboeking verdwijnt weer). Bij Gebruikers kun je per gebruiker beheerdersrechten geven of weghalen, bijvoorbeeld aan je boekhouder. Het beheerderswachtwoord (en inloggen met gezicht) heeft altijd beheerdersrechten."
 }
