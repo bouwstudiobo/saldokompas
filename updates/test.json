@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.19",
+ "versie": "1.8.10.20",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.19.zip",
- "sha256": "b69c409d3461928a69fb0b1962e0b267ea6e8bca67399b6e78dda35be5e621b8",
- "wijzigingen": "- Betaversie: de donatieknop opent een nieuwe Mollie-betaallink met het SaldoKompas-logo en de oranje betaalknop op de checkout."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.20.zip",
+ "sha256": "a4a1e36bc0e7392696c476174be8adbc733cb2e14ed218afa5782f2e5997b90f",
+ "wijzigingen": "- Betaversie: bij Over en Hoe het is ontstaan staat nu dat SaldoKompas sinds 2025 in ontwikkeling is."
 }
