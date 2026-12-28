@@ -1,7 +1,7 @@
 {
- "versie": "1.8.10.20",
+ "versie": "1.8.10.21",
  "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.20.zip",
- "sha256": "a4a1e36bc0e7392696c476174be8adbc733cb2e14ed218afa5782f2e5997b90f",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.10.21.zip",
+ "sha256": "ba5d0f488e7d813bd183d0cb988f616f81fd9fcdc8264467041f3c3fb1fae0ff",
  "wijzigingen": "- Betaversie: bij Over en Hoe het is ontstaan staat nu dat SaldoKompas sinds 2025 in ontwikkeling is."
 }
