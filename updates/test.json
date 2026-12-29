@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.4",
+ "versie": "1.8.11.5",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.4.zip",
- "sha256": "0fbeb52c5442ad881d8440f40f4e7a6c6e1bec7d596c797120a92aae10547bc2",
- "wijzigingen": "- Beveiliging: het wachtwoord van de beheerder staat niet meer leesbaar in het bestand .env, maar versleuteld. Bestaande wachtwoorden worden bij het starten vanzelf omgezet; je wachtwoord blijft hetzelfde. Het bestand is bovendien alleen nog leesbaar voor de eigenaar (Linux).\n- Wachtwoord vergeten? Als beheerder ingelogd (bijvoorbeeld met gezicht) stel je bij Instellingen, Algemeen en back-up, tab Inloggen een nieuw wachtwoord in zonder het oude. Op de computer zelf kan het ook met de opdracht python3 -m app.wachtwoord.\n- Het invulveld \"Minuten zonder activiteit\" is smaller.\n- Het logo staat nu ook op het scherm tijdens het bijwerken."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.5.zip",
+ "sha256": "60f0f1cc05dbea5f8120fb4eb7ccb2e719afbfdc93bb47c3df6b5b2f1d0f4655",
+ "wijzigingen": "- Wat is nieuw: oude vermeldingen van de naam BedrijfsKompas en van het adres van de updatecontrole zijn uit de versiegeschiedenis gehaald."
 }
