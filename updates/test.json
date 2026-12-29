@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.11",
+ "versie": "1.8.11.12",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.11.zip",
- "sha256": "f780b9526f0cf273f276d337fdc4eb1b2725c2c62ebd99fa0044ba0b24fbd81d",
- "wijzigingen": "- Kas en bank: \"Laatste transactie\" op de rekeningtegel telt alleen echte bank- en kasmutaties, net als \"bijgewerkt t/m\" op het dashboard."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.12.zip",
+ "sha256": "02bcb81b8fa97fead3e3814335efca1672d2fa1c4b3fc5638d48c14941d8456d",
+ "wijzigingen": "- Kas en bank en Dashboard: \"Laatste transactie\" en \"bijgewerkt t/m\" tonen de datum van de laatste banktransactie uit je bankbestand (voor kas: de laatste kasmutatie)."
 }
