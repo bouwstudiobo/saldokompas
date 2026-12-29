@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.5",
+ "versie": "1.8.11.6",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.5.zip",
- "sha256": "76badaafd9ee16ebd6bae8c2a3d76e20ac061279ead4795273693248a4eb2b31",
- "wijzigingen": "- Het invulveld \"Minuten zonder activiteit\" is smaller.\n- Het logo staat nu ook op het scherm tijdens het bijwerken."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.6.zip",
+ "sha256": "5c0dbfa4d5e7a43eb1c3bedd47baa681da00ec36ad96512cfed4ae087151bd3d",
+ "wijzigingen": "- Over SaldoKompas, tab Downloads (betaversie): de knop \"Downloadaantallen verversen\" verschijnt alleen nog als het automatisch ophalen mislukt."
 }
