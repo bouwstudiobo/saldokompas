@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.10",
+ "versie": "1.8.11.11",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.10.zip",
- "sha256": "b1fc8611cf0d64949744b96aee8791c4db6460d3865dd3a622ebad40d082186d",
- "wijzigingen": "- Programma-update: bij het openen van dit tabblad controleert het programma meteen of er een nieuwe versie is. De knop \"Nu controleren\" is er alleen nog als dat niet lukt.\n- Inloggen: sluit je het laatste tabblad van het programma, dan moet je bij het opnieuw openen opnieuw inloggen. Een tweede tabblad naast een open tabblad blijft ingelogd."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.11.zip",
+ "sha256": "f780b9526f0cf273f276d337fdc4eb1b2725c2c62ebd99fa0044ba0b24fbd81d",
+ "wijzigingen": "- Kas en bank: \"Laatste transactie\" op de rekeningtegel telt alleen echte bank- en kasmutaties, net als \"bijgewerkt t/m\" op het dashboard."
 }
