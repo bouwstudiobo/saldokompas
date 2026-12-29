@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.14",
+ "versie": "1.8.11.15",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.14.zip",
- "sha256": "d01b059781ed67d45d1093e03b3b429efd276a7e18f8f32b10d8ef77ee64c94a",
- "wijzigingen": "- Importeren uit een auditfile: een dagboek dat het programma niet kent hoeft de import niet meer te stoppen. Het volgt de soort van het dagboek (bank, kas, beginbalans) of wordt als memoriaal geboekt. Na het importeren staat er hoe elk dagboek is behandeld."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.15.zip",
+ "sha256": "bf8a1afcbe00ffe07943320e27da306f138b86ae85ea9a47ae9c6650359ff51a",
+ "wijzigingen": "- Overdracht: na het terugontvangen van een administratie blijf je in hetzelfde bedrijf, met de melding dat de teruggave gelukt is."
 }
