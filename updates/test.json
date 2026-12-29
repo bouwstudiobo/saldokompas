@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.12",
+ "versie": "1.8.11.13",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.12.zip",
- "sha256": "02bcb81b8fa97fead3e3814335efca1672d2fa1c4b3fc5638d48c14941d8456d",
- "wijzigingen": "- Kas en bank en Dashboard: \"Laatste transactie\" en \"bijgewerkt t/m\" tonen de datum van de laatste banktransactie uit je bankbestand (voor kas: de laatste kasmutatie)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.13.zip",
+ "sha256": "b0e1aa8373d9c378ecd33319fc8d5deb0c294351cf3b889291db8a70ba103afd",
+ "wijzigingen": "- Inloggen: het SaldoKompas-logo staat boven de inlogpagina's (met wachtwoord en met gezicht)."
 }
