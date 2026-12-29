@@ -1,7 +1,8 @@
 {
- "versie": "1.8.11.15",
+ "versie": "1.8.14",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.15.zip",
- "sha256": "bf8a1afcbe00ffe07943320e27da306f138b86ae85ea9a47ae9c6650359ff51a",
- "wijzigingen": "- Overdracht: na het terugontvangen van een administratie blijf je in hetzelfde bedrijf, met de melding dat de teruggave gelukt is."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.zip",
+ "sha256": "60efebe899a1e4545275b4406e359567fd1915e079365e55743ba45224b11add",
+ "wijzigingen": "Nieuw\n- Gebruiksaanwijzing: in het menu staat nu Gebruiksaanwijzing. Die opent de handleiding (pdf) in een nieuw tabblad, ook zonder internet.\n- Back-ups worden versleuteld met een eigen back-upwachtwoord (Instellingen, Algemeen en back-up). Je krijgt daarbij een herstelsleutel die je veilig bewaart; hiermee open je een back-up ook als je het wachtwoord kwijt bent. Bestaande back-ups blijven gewoon werken.\n- Bestanden voor de boekhouder (Overdracht) kun je met een wachtwoord versturen. Spreek het wachtwoord apart af; het wordt niet in het bestand bewaard. Zonder wachtwoord versturen kan nog steeds, als je dat bewust kiest.\n\nOpgelost\n- Een nieuwe installatie opent nu direct met het scherm Bedrijf toevoegen. Daarna volgen de gebruiksrechten.",
+ "download_release": "https://github.com/bouwstudiobo/saldokompas/releases/download/v1.8.14/SaldoKompas-update-1.8.14.zip"
 }
