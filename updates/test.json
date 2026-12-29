@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.7",
+ "versie": "1.8.11.8",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.7.zip",
- "sha256": "b42b8a77805cf0724c6afa2b3a17acb9961a851d98982086a9c37423f721c682",
- "wijzigingen": "- Dashboard: de tegel Saldo bank en kas toont tot welke datum het is bijgewerkt (de laatste boeking op bank of kas in dat jaar)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.8.zip",
+ "sha256": "757769132b2bc481905e435bc12adddcd68b63ee7cabaaab706303c9f2ce922e",
+ "wijzigingen": "- Inloggen: sluit je de browser, dan ben je ook uitgelogd. Bij het opnieuw openen log je weer in.\n- Programma-update: met Testversies aan kijkt het programma elk uur naar nieuwe versies in plaats van elke 12 uur."
 }
