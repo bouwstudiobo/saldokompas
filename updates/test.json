@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.3",
+ "versie": "1.8.11.4",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.3.zip",
- "sha256": "70eecaf3a7e1cd88ac85109b8e2dfa3408c558b49cd4f436baf0e3c002f0e746",
- "wijzigingen": "- Beveiliging: inloggen gaat nu via een eigen inlogpagina in plaats van het inlogvenster van de browser. Met wachtwoord (of gezicht, zoals voorheen) kom je binnen, en in het menu staat Uitloggen.\n- Automatisch uitloggen na 5 minuten zonder activiteit. De tijd is instelbaar (Instellingen, Algemeen en back-up, tab Inloggen); 0 betekent niet automatisch uitloggen.\n- Na 3 foute inlogpogingen is het adres waarvandaan het gebeurde 15 minuten geblokkeerd. De beheerder kan dat opheffen bij Gebruikers, en elke blokkade komt in het logboek.\n- Bij Wat is nieuw staat nu per versie de datum. Voor de eerste versies is dat de maand.\n- Over SaldoKompas, tab Downloads (betaversie): de aantallen worden automatisch opgehaald zodra je het tabblad opent."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.4.zip",
+ "sha256": "0fbeb52c5442ad881d8440f40f4e7a6c6e1bec7d596c797120a92aae10547bc2",
+ "wijzigingen": "- Beveiliging: het wachtwoord van de beheerder staat niet meer leesbaar in het bestand .env, maar versleuteld. Bestaande wachtwoorden worden bij het starten vanzelf omgezet; je wachtwoord blijft hetzelfde. Het bestand is bovendien alleen nog leesbaar voor de eigenaar (Linux).\n- Wachtwoord vergeten? Als beheerder ingelogd (bijvoorbeeld met gezicht) stel je bij Instellingen, Algemeen en back-up, tab Inloggen een nieuw wachtwoord in zonder het oude. Op de computer zelf kan het ook met de opdracht python3 -m app.wachtwoord.\n- Het invulveld \"Minuten zonder activiteit\" is smaller.\n- Het logo staat nu ook op het scherm tijdens het bijwerken."
 }
