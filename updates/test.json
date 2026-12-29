@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.9",
+ "versie": "1.8.11.10",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.9.zip",
- "sha256": "b5aef3a92c5ab97a63fe8f3dbf4ba30731ac882af285227156298efd477db173",
- "wijzigingen": "- Dashboard: \"bijgewerkt t/m\" bij Saldo bank en kas telt alleen echte bank- en kasmutaties; een memoriaalboeking verschuift de datum niet meer."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.10.zip",
+ "sha256": "b1fc8611cf0d64949744b96aee8791c4db6460d3865dd3a622ebad40d082186d",
+ "wijzigingen": "- Programma-update: bij het openen van dit tabblad controleert het programma meteen of er een nieuwe versie is. De knop \"Nu controleren\" is er alleen nog als dat niet lukt.\n- Inloggen: sluit je het laatste tabblad van het programma, dan moet je bij het opnieuw openen opnieuw inloggen. Een tweede tabblad naast een open tabblad blijft ingelogd."
 }
