@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.1",
- "datum": "2026-12-28",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.1.zip",
- "sha256": "f066d09908f74d3b24ed9410b6300cba5891bdca76e8b6af6b3f2bf0dfc4887a",
- "wijzigingen": "- Overdracht ontvangen: opgelost dat het ontvangen of terugsturen van een bedrijf met een leveranciersrelatie uit een auditfile stopte met de fout \"UNIQUE constraint failed: leveranciers.administratie_id, leveranciers.xaf_id\"."
+ "versie": "1.8.11.2",
+ "datum": "2026-12-29",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.2.zip",
+ "sha256": "6d1e53185937c870114bda7a35430bfccf57aa93ed6c56f752c079cac1ae8b05",
+ "wijzigingen": "- Bank: de gele uitleg bij het importeren heeft nu een kruisje. Na wegklikken blijft hij weg (per browser onthouden); via de link CAMT.053 bij het bestand kiezen haal je hem terug."
 }
