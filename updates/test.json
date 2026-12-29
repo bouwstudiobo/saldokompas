@@ -2,6 +2,6 @@
  "versie": "1.8.11.5",
  "datum": "2026-12-29",
  "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.5.zip",
- "sha256": "aa00203a1bc4a364d3e345f2bfe8b219b4942f2cfec09283eb7a85f75aabb6ba",
+ "sha256": "76badaafd9ee16ebd6bae8c2a3d76e20ac061279ead4795273693248a4eb2b31",
  "wijzigingen": "- Het invulveld \"Minuten zonder activiteit\" is smaller.\n- Het logo staat nu ook op het scherm tijdens het bijwerken."
 }
