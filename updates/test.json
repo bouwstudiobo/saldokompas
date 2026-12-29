@@ -1,7 +1,7 @@
 {
- "versie": "1.8.14.1",
+ "versie": "1.8.14.2",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.1.zip",
- "sha256": "2bac483ff60c8dbe1dbc71262d634705203fad946c18ca0e5c5cc83c3a22427b",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.2.zip",
+ "sha256": "af8c399775d6d24c301017a02e9e74a72166389e0486a44f61091c12af49bc6d",
  "wijzigingen": "Nieuw\n- Dagelijkse back-up: bij Instellingen, Algemeen en back-up kies je een tijd waarop elke dag automatisch een back-up wordt gemaakt, als er sinds de vorige back-up iets is gewijzigd. Handig als het programma dag en nacht aanstaat."
 }
