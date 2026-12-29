@@ -1,7 +1,7 @@
 {
- "versie": "1.8.11.15",
+ "versie": "1.8.12.1",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.11.15.zip",
- "sha256": "bf8a1afcbe00ffe07943320e27da306f138b86ae85ea9a47ae9c6650359ff51a",
- "wijzigingen": "- Overdracht: na het terugontvangen van een administratie blijf je in hetzelfde bedrijf, met de melding dat de teruggave gelukt is."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.12.1.zip",
+ "sha256": "1f5550cbec5a2668f06b49c543a90996b631bb30b882ac602f632667212fb900",
+ "wijzigingen": "- Producten: een nieuwe factuurregel vult niet meer automatisch product D01 in. Je kiest zelf het product, of zet er bij Producten één als standaard (knop Maak standaard). Zo krijgt een bedrijf zonder btw, zoals een stichting, geen btw meer op nieuwe regels."
 }
