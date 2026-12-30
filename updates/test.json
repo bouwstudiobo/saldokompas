@@ -1,7 +1,7 @@
 {
- "versie": "1.8.14.5",
+ "versie": "1.8.14.6",
  "datum": "2026-12-30",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.5.zip",
- "sha256": "230e442bc0fd72c8d6180f9305524bd51ddac72a994f5ae0a2c4106fc989d063",
- "wijzigingen": "Nieuw\n- Gevoelige instellingen (bankrekening, e-mail, gebruikers, inloggen en back-up) zijn na de eerste keer invullen vergrendeld. Om iets te wijzigen vul je even opnieuw je wachtwoord in; daarna kun je 10 minuten wijzigen. Wijzigingen van bankrekening en e-mailadressen komen met oud en nieuw in het logboek (Instellingen, Gebruikers)."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.6.zip",
+ "sha256": "e77a391c7f5830cde22687c680055debb3d4d44d31b2609d8f086250173fcb68",
+ "wijzigingen": "Nieuw\n- De melding dat de instellingen vergrendeld zijn kun je wegklikken. Welke tabbladen vergrendeld zijn zie je aan het slotje (🔒)."
 }
