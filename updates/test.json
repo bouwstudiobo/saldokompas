@@ -1,7 +1,7 @@
 {
- "versie": "1.8.14.3",
+ "versie": "1.8.14.4",
  "datum": "2026-12-29",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.3.zip",
- "sha256": "e80c61ef8a1e90cbd38b2c8521e5ae674d70d907ffd1df3f30a24488c0f37909",
- "wijzigingen": "Nieuw\n- Facturen tonen op de startpagina en in de factuur een duidelijkere status: verstuurd, deels betaald of vervallen, in plaats van alleen definitief.\n- Dagelijkse back-up: bij Instellingen, Algemeen en back-up kies je een tijd waarop elke dag automatisch een back-up wordt gemaakt, als er sinds de vorige back-up iets is gewijzigd. Handig als het programma dag en nacht aanstaat."
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.4.zip",
+ "sha256": "a847975887ed331a5cf1a32491cf2cde593fd45f1f19294e41835d4b8efc8a84",
+ "wijzigingen": "Nieuw\n- Het menu staat standaard ingeklapt. Klap je zelf een onderdeel open, dan blijft dat zo.\n- Facturen tonen op de startpagina en in de factuur een duidelijkere status: verstuurd, deels betaald of vervallen, in plaats van alleen definitief.\n- Dagelijkse back-up: bij Instellingen, Algemeen en back-up kies je een tijd waarop elke dag automatisch een back-up wordt gemaakt, als er sinds de vorige back-up iets is gewijzigd. Handig als het programma dag en nacht aanstaat."
 }
