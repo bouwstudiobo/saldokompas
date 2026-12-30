@@ -1,7 +1,7 @@
 {
- "versie": "1.8.14.9",
+ "versie": "1.8.14.10",
  "datum": "2026-12-30",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.9.zip",
- "sha256": "fed258c0a22be5c1b5bc33c610d2c34b3c96d4e5d2cc6d50839d940c69a863ca",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.14.10.zip",
+ "sha256": "ee981cb61d2963109ea2d3d72881b001c6601d17394677c273249c55a74bf641",
  "wijzigingen": "Nieuw\n- Gevoelige instellingen (bankrekening, e-mail, gebruikers, inloggen en back-up) zijn na de eerste keer invullen vergrendeld. Om iets te wijzigen vul je even opnieuw je wachtwoord in; daarna kun je 10 minuten wijzigen. Een slotje (🔒) bij de tabbladen laat zien wat vergrendeld is, en de melding daarover kun je wegklikken. Wijzigingen van bankrekening en e-mailadressen komen met oud en nieuw in het logboek (Instellingen, Algemeen en back-up, tabblad Gebruikers).\n- Ook een export (auditfile, rapporten naar Excel of CSV) en een overdracht aan de boekhouder vragen eerst je wachtwoord. Een overdracht is altijd versleuteld met een wachtwoord; zonder wachtwoord versturen kan niet meer. Een knop bedenkt desgewenst een sterk wachtwoord.\n- Het menu staat standaard ingeklapt. Klap je zelf een onderdeel open, dan blijft dat zo.\n- Facturen tonen op de startpagina en in de factuur een duidelijkere status: verstuurd, deels betaald of vervallen, in plaats van alleen definitief.\n- Dagelijkse back-up: bij Instellingen, Algemeen en back-up kies je een tijd waarop elke dag automatisch een back-up wordt gemaakt, als er sinds de vorige back-up iets is gewijzigd. Handig als het programma dag en nacht aanstaat."
 }
