@@ -1,7 +1,7 @@
 {
- "versie": "1.8.15.2",
+ "versie": "1.8.15.3",
  "datum": "2026-12-31",
- "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.15.2.zip",
- "sha256": "8004a43d576a26a2f77f9b29d0effa987be00667c36e7faee4cb71d91d750df6",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.15.3.zip",
+ "sha256": "bcc2efe040323fde14d54ad05bfb92fe96875e04277d4a6d908013b678f1f465",
  "wijzigingen": "Nieuw\n- Bij Instellingen, Algemeen en back-up, tabblad Programma-update kun je nu kiezen om ook betaversies te ontvangen: tussenversies met nieuwe functies om vroeg uit te proberen. Uitzetten kan altijd."
 }
