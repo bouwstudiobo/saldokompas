@@ -1,0 +1,7 @@
+{
+ "versie": "1.8.15.3.1",
+ "datum": "2027-01-01",
+ "download": "https://raw.githubusercontent.com/bouwstudiobo/saldokompas/main/updates/SaldoKompas-update-1.8.15.3.1.zip",
+ "sha256": "1fa47f8cdf796f92e5706427753a230fd0f9faccfd4197620ee376f8e280c7b1",
+ "wijzigingen": "Nieuw\n- Op 1 januari staat het nieuwe jaar meteen klaar in de jaarkeuze en staat het standaard voorop, ook voordat er iets in geboekt is.\n- Van januari tot en met maart laat het dashboard en de facturenlijst een melding zien als het vorige boekjaar nog niet is afgesloten.\n- Bij Instellingen, Algemeen en back-up, tabblad Programma-update kun je nu kiezen om ook betaversies te ontvangen: tussenversies met nieuwe functies om vroeg uit te proberen. Uitzetten kan altijd."
+}
